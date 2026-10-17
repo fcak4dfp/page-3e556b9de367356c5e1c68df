@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-1ac66f5fea.buold.cn/sitemap.xml

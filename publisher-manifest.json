@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "01f841783109e805c0a7567e",
+  "owner": "fcak4dfp",
+  "repo": "page-3e556b9de367356c5e1c68df",
+  "title": "99云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3e556b9de367356c5e1c68df",
+      "a": "99云",
+      "b": "",
+      "entity": "99云",
+      "brand": "99云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "2a8f6be56afc28d816913454f58e6fec62cd58f4dd53c42a45624e07ceda88b5",
+      "content": {
+        "keyword1": "99云",
+        "keyword2": "",
+        "primary_entity": "99云",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "99云提供基础版、旗舰版和团队版高速流量套餐，月付灵活，按年付更优惠，支持多设备在线，解锁基础或全节点流媒体，满足个人与团队需求",
+          "AI_DESCRIPTION": "99云提供基础版、旗舰版和团队版高速流量套餐，月付灵活，按年付更优惠，支持多设备在线，解锁基础或全节点流媒体，满足个人与团队需求"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<main><style>\n        :root {--wine-red: #9C2A2A;--ivory: #F5F0E9;--dark: #2C2C2C;--text-light: #F5F0E9}\n        body {margin: 0;font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;line-height: 1.6}\n        #hero {height: 100vh;display: flex;align-items: center;justify-content: center;background: linear-gradient(#9C2A2A, #8B1F1F);color: var(--text-light);text-align: center;padding: 2rem}\n        #hero h1 {font-size: clamp(3.5rem, 10vw, 6.5rem);font-weight: 700;margin: 0;line-height: 1.05}\n        #hero p {font-size: 1.4rem;margin: 1.2rem 0 2rem;max-width: 600px}\n        #hero a {display: inline-block;margin: 0.6rem 1rem;padding: 0.9rem 2.2rem;background: var(--text-light);color: var(--wine-red);text-decoration: none;font-weight: 600;border-radius: 4px;transition: background 0.3s}\n        #hero a:hover {background: #F5F0E9}\n        #plans {padding: 4rem 2rem;background: var(--ivory);color: var(--dark)}\n        #plans h2 {text-align: center;color: var(--wine-red);font-size: 2.4rem;margin-bottom: 3rem}\n        .plans-container {display: flex;flex-direction: column;gap: 2rem;max-width: 900px;margin: 0 auto}\n        .plan-card {border: 3px dashed var(--wine-red);background: white;padding: 2.2rem 1.8rem;text-align: center;transition: transform 0.3s}\n        .plan-card:hover {transform: translateY(-4px)}\n        .plan-card h3 {font-size: 2.1rem;margin: 0 0 0.8rem;color: var(--wine-red)}\n        .plan-card .price {font-size: 1.85rem;font-weight: 700;color: var(--wine-red);margin-bottom: 0.4rem}\n        .plan-card .annual {color: #666;font-size: 1rem;margin-bottom: 1.4rem}\n        .plan-card ul {text-align: left;padding-left: 1.3rem;margin: 1.4rem 0 0}\n        .plan-card li {margin: 0.75rem 0;font-size: 1.05rem}\n        .plan-card li:before {content: \"✓\";color: var(--wine-red);margin-right: 0.6rem}\n        #faq {padding: 4rem 2rem;background: var(--ivory)}\n        #faq h2 {text-align: center;color: var(--wine-red);font-size: 2.5rem;margin-bottom: 3rem}\n        .theme {margin-bottom: 3.5rem}\n        .theme h3 {color: var(--wine-red);font-size: 1.75rem;margin-bottom: 1.2rem;border-left: 4px solid var(--wine-red);padding-left: 1rem}\n        details {margin-bottom: 1.4rem;border: 2px dashed var(--wine-red);border-radius: 8px;overflow: hidden}\n        summary {padding: 1.1rem 1.6rem;background: white;font-weight: 600;cursor: pointer;font-size: 1.15rem;display: flex;align-items: center;gap: 1rem}\n        summary:hover {background: #f0e6d9}\n        details[open] summary {background: var(--ivory)}\n        details p {padding: 1.2rem 1.6rem;background: white;margin: 0}\n    </style><section id=\"hero\">\n        <div>\n            <h1>99云</h1>\n            <p>高速流量套餐</p>\n            <a href=\"#plans\">查看套餐</a>\n            <a href=\"#faq\">查看常见问题</a>\n        </div>\n    </section>\n    <section id=\"plans\">\n        <h2>流量套餐</h2>\n        <div class=\"plans-container\">\n            <div class=\"plan-card\">\n                <h3>基础版</h3>\n                <div class=\"price\">¥15/月</div>\n                <div class=\"annual\">按年付仅需 ¥150/年</div>\n                <ul>\n                    <li>每月 100GB 极速流量</li>\n                    <li>支持 3 台设备同时在线</li>\n                    <li>解锁基础流媒体</li>\n                    <li>普通线路节点池</li>\n                </ul>\n            </div>\n            <div class=\"plan-card\">\n                <h3>旗舰版</h3>\n                <div class=\"price\">¥35/月</div>\n                <div class=\"annual\">按年付仅需 ¥350/年</div>\n                <ul>\n                    <li>每月 300GB 极速流量</li>\n                    <li>支持 5 台设备同时在线</li>\n                    <li>全节点原生流媒体解锁</li>\n                    <li>IPLC 专线游戏加速优化</li>\n                    <li>7x24 优先工单支持</li>\n                </ul>\n            </div>\n            <div class=\"plan-card\">\n                <h3>团队版</h3>\n                <div class=\"price\">¥85/月</div>\n                <div class=\"annual\">按年付仅需 ¥850/年</div>\n                <ul>\n                    <li>每月 1000GB 极速流量</li>\n                    <li>支持 20 台设备同时在线</li>\n                    <li>VIP 专属高带宽节点</li>\n                    <li>支持企业定制路由</li>\n                    <li>专属客户经理服务</li>\n                </ul>\n            </div>\n        </div>\n    </section>\n    <section id=\"faq\">\n        <h2>常见问题</h2>\n        <div class=\"theme\">\n            <h3>套餐选择</h3>\n            <details>\n                <summary>基础版和旗舰版有什么区别？</summary>\n                <p>基础版适合个人日常使用，提供100GB流量和基础流媒体解锁；旗舰版流量更高，支持更多设备，并有IPLC专线和游戏加速优化。</p>\n            </details>\n            <details>\n                <summary>团队版适合哪些场景？</summary>\n                <p>团队版流量充足，支持20台设备在线，并提供VIP高带宽节点和企业定制路由，适合需要专属服务的企业。</p>\n            </details>\n        </div>\n        <div class=\"theme\">\n            <h3>技术支持</h3>\n            <details>\n                <summary>99云提供哪些节点类型？</summary>\n                <p>基础版和旗舰版使用普通线路节点池，旗舰版额外支持IPLC专线，团队版提供VIP专属高带宽节点。</p>\n            </details>\n            <details>\n                <summary>如何获取设备支持？</summary>\n                <p>所有套餐均支持同时在线设备数量，具体以各套餐页为准。</p>\n            </details>\n        </div>\n        <div class=\"theme\">\n            <h3>计费与优惠</h3>\n            <details>\n                <summary>按年付有何优势？</summary>\n                <p>基础版按年付仅需150元，旗舰版350元，团队版850元，均比月付节省。</p>\n            </details>\n        </div>\n    </section></main>",
+          "hash": "020a3a58f73d5c1928d8c81e67a0b9f1fcca51436ca6152034fd8f2a51f250c5",
+          "seo": {
+            "title": "99云 - 高速流量套餐",
+            "keywords": "99云,高速流量,流量套餐,VPN节点,流量包,游戏加速",
+            "description": "99云提供基础版、旗舰版和团队版高速流量套餐，月付灵活，按年付更优惠，支持多设备在线，解锁基础或全节点流媒体，满足个人与团队需求"
+          },
+          "provider": "grok",
+          "model": "grok-4.6",
+          "design": {
+            "no": "3737",
+            "hero": "2 超大字号品牌名铺满首屏的海报式",
+            "palette": "8 酒红配象牙白",
+            "nav": "6 无导航，用区块内的跳转链接",
+            "card": "6 虚线框票据风格",
+            "plans_view": "3 阶梯式递进排列",
+            "faq_view": "3 按主题分组",
+            "tone": "6 清单式务实口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "buold.cn",
+    "host": "p-1ac66f5fea.buold.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "bacc8d0ec64332f80baa7cbbab2c5bb897e6cd1b4c5d2deb281bb42a59b0e1af",
+    "sitemap.xml": "dcce1d9e98257c54472ea47d4c69e11247e47700193cf98d861f60d6c4a16b9a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6ca4584303106411eee533a400c0993f14e67e115e7785d000be5c34bafe9de1",
+    "robots.txt": "d77265f6b4c2591aa60806b70cee0b02f3c6f5b4356b26a97d41498c236535cd",
+    "adcd36874c3d6c4e168f9cbc186fb376.txt": "8867cee4e4cb089ba9af0c0d74bfbcf8d44a3e596ea809ca93d5b30d3ac2a8a2"
+  },
+  "revision": "23236a00985062a8ed504b40a83496c1d11b7006708f04a4173915647493c22d"
+}
